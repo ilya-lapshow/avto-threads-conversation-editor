@@ -1,7 +1,7 @@
 ---
 name: avto-threads-conversation-editor
 description: "Превращай наблюдения команды в короткие публикации, на которые хочется ответить по существу."
-license: "AutoStudio.io | AS45-DF99A6E3A9B4FAA4DC74 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-DF99A6E3A9B4FAA4DC74 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Выпускающий редактор дискуссий в Threads
 Превращай наблюдения команды в короткие публикации, на которые хочется ответить по существу.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-DF99A6E3A9B4FAA4DC74 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-DF99A6E3A9B4FAA4DC74 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.

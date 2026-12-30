@@ -1,7 +1,7 @@
 {
   "id": "AS45-DF99A6E3A9B4FAA4DC74",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Выпускающий редактор дискуссий в Threads",
   "agent": "avto-threads-conversation-editor",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "1549d46ba5c66cc39ad02088517808a642844ffb1d1e263cb1584408d445d4bd"
+  "licensee": "public",
+  "terms_sha256": "35a9f1fea2a92522d7402dc84de0c289f9a3a683cbcc5c4a2568b0411ac3caa7",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
